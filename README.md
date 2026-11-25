@@ -15,7 +15,7 @@ Hi there, I am P V Vidya, a Software Developer-turned-Technical Writer with 8+ y
 
 - 🎓 Computer Science Engineer with rich experience in Technical Writing and Content Development
 - 💻 Background in Java web development and testing
-- ✍️ AI Proficient, experienced in Markdown, Doc-as-code, DITA
+- ✍️ AI-Proficient, experienced in Markdown, Doc-as-code, DITA
 - 🔧 Comfortable working with developers, reading codebases, and shipping docs
 
 ---
@@ -23,9 +23,11 @@ Hi there, I am P V Vidya, a Software Developer-turned-Technical Writer with 8+ y
 ## Tools & Technologies
 
 **Writing & Docs**
+
 API Documentation, REST and GraphQL API docs, Developer guides, Release notes, Information architecture, Content Migration, Conformance to Style Guides, Admin Guides, Config Guides, User Guides, Help docs and FAQs, Doc-as-Code, AI-Assisted Technical Writing, AI Content Verification & Fact-Checking, Prompt Engineering, SME interviews, Agile, Collaboration with engineering and product management teams, Docusaurus, Oxygen XML, Tridion Docs, Publication Manager, Confluence, Zendesk, Guidde video creation, Camtasia, Snagit, Visio, Navattic
 
 **Technical**
+
 OpenAPI/Swagger, Postman, Request/Response Schemas, Markdown, JSON, YAML, XML, DITA, HTML/CSS, Python, Java / J2EE, JavaScript, React JS, SQL, Programming, Git, Bitbucket, VS Code, Netlify, Jira, Gemini, Claude Cowork, Claude skill development, Salesforce Sales Cloud and Platform
 
 ---
