@@ -7,7 +7,15 @@ Hi there, I am P V Vidya, a Software Developer-turned-Technical Writer with 8+ y
 
 | Document | Type | Tools | Status |
 |----------|------|-------|--------|
-| [] | CERN ECR/TDR Documentation | Markdown, GitHub | ✅️ Complete |
+| [] |User Guide | Markdown, Doc As Code | ✅️ Complete |
+| [] | REST API Reference | Markdown, Doc As Code | ✅️ Complete |
+| [] | GraphQL API Reference | Markdown, Doc As Code | ✅️ Complete |
+| [] | Sample App | ReactJS, Python | ✅️ Complete |
+| [] | Sample AI Agent | - | ✅️ Complete |
+
+
+
+
 
 ---
 
