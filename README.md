@@ -22,7 +22,11 @@ Hi there, I am P V Vidya, a Software Developer-turned-Technical Writer with 8+ y
 
 ## Tools & Technologies
 
-OpenAPI/Swagger | REST and GraphQL API docs | Postman | Request/Response Schemas | Markdown | JSON | YAML | Python | AI-Assisted Technical Writing | Prompt Engineering | AI Content Verification & Fact-Checking | Bitbucket | Doc-as-Code | VS Code | Docusaurus | Netlify | Jira | Gemini | Claude Cowork | Claude skill development | Developer guides | Release notes  | Information architecture | Guidde video creation | SME interviews | Agile | Collaboration with engineering and product management teams | Oxygen XML | Publication Manager | Tridion Docs | Snagit | Confluence | Camtasia | Visio | Git | API Documentation | Content Migration | Conformance to Style Guides | DITA | Admin Guides, Config Guides, User Guides, Help docs and FAQs | Programming | Java / J2EE | JavaScript | React JS | XML | HTML/CSS | SQL | Navattic | Zendesk | Salesforce Sales Cloud and Platform | MS Dynamics
+**Writing & Docs**
+API Documentation, REST and GraphQL API docs, Developer guides, Release notes, Information architecture, Content Migration, Conformance to Style Guides, Admin Guides, Config Guides, User Guides, Help docs and FAQs, Doc-as-Code, AI-Assisted Technical Writing, AI Content Verification & Fact-Checking, Prompt Engineering, SME interviews, Agile, Collaboration with engineering and product management teams, Docusaurus, Oxygen XML, Tridion Docs, Publication Manager, Confluence, Zendesk, Guidde video creation, Camtasia, Snagit, Visio, Navattic
+
+**Technical**
+OpenAPI/Swagger, Postman, Request/Response Schemas, Markdown, JSON, YAML, XML, DITA, HTML/CSS, Python, Java / J2EE, JavaScript, React JS, SQL, Programming, Git, Bitbucket, VS Code, Netlify, Jira, Gemini, Claude Cowork, Claude skill development, Salesforce Sales Cloud and Platform
 
 ---
 
