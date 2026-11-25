@@ -13,9 +13,9 @@ Hi there, I am P V Vidya, a Software Developer-turned-Technical Writer with 8+ y
 
 ## About me
 
-- 🎓 Chemistry graduate with self-taught software development experience
-- 💻 Background in Python, web development, and AI integration
-- ✍️ Passionate about making technical concepts accessible
+- 🎓 Computer Science Engineer with rich experience in Technical Writing and Content Development
+- 💻 Background in Java web development and testing
+- ✍️ AI Proficient, experienced in Markdown, Doc-as-code, DITA
 - 🔧 Comfortable working with developers, reading codebases, and shipping docs
 
 ---
