@@ -4,8 +4,6 @@
 
 > Bridging *software engineering* and *documentation* for confident adoption
 
-![Portrait of P V Vidya](https://i.postimg.cc/nhD0zMC5/Vidya-photo.jpg)
-
 Hi there, I am P V Vidya, a Software Developer-turned-Technical Writer with 8+ years of broad experience creating User Guides, Developer Documentation, and learning aids, and 5 years designing, developing, and testing software applications in Java / J2EE. I help teams create content that supports confident adoption and smoother workflows.
 
 - [View Writing Samples](#selected-work)
